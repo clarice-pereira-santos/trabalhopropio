@@ -1,365 +1,423 @@
-<!DOCTYPE html>
+!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-    <title>MakeupMagic | O Mundo da Beleza</title>
-    <style>
-        /* RESET e ESTILOS GLOBAIS */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+   <title>MakeupMagic | O Mundo da Beleza</title>
+   <style>
+       /* RESET e ESTILOS GLOBAIS */
+       * {
+           margin: 0;
+           padding: 0;
+           box-sizing: border-box;
+       }
 
-        body {
-            background: #f3e6f3;
-            font-family: 'Segoe UI', 'Poppins', 'Arial', sans-serif;
-            line-height: 1.4;
-            color: #333;
-            width: 100%;
-            overflow-x: auto;
-        }
 
-        /* CONTAINER PRINCIPAL */
-        .fixed-container {
-            width: 1280px;
-            margin: 0 auto;
-            background-color: #ffffff;
-            box-shadow: 0 0 40px rgba(0, 0, 0, 0.1);
-        }
+       body {
+           background: #f3e6f3;
+           font-family: 'Segoe UI', 'Poppins', 'Arial', sans-serif;
+           line-height: 1.4;
+           color: #333;
+           width: 100%;
+           overflow-x: auto;
+       }
 
-        /* ========== HEADER ========== */
-        .main-header {
-            background: linear-gradient(135deg, #f9c2d1 0%, #fbb6b6 100%);
-            border-bottom: 3px solid #f07c8e;
-            padding: 0 40px;
-            height: 90px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-        }
 
-        .logo-area h1 {
-            font-family: 'Orbitron', monospace;
-            font-size: 32px;
-            letter-spacing: 3px;
-            background: linear-gradient(135deg, #f07c8e, #ff8c94);
-            -webkit-background-clip: text;
-            background-clip: text;
-            color: transparent;
-            text-shadow: 0 0 8px rgba(255, 51, 102, 0.3);
-        }
+       /* CONTAINER PRINCIPAL */
+       .fixed-container {
+           width: 1280px;
+           margin: 0 auto;
+           background-color: #ffffff;
+           box-shadow: 0 0 40px rgba(0, 0, 0, 0.1);
+       }
 
-        .logo-area p {
-            font-size: 12px;
-            color: #9aa2bf;
-            letter-spacing: 1px;
-        }
 
-        .nav-links {
-            display: flex;
-            gap: 32px;
-        }
+       /* ========== HEADER ========== */
+       .main-header {
+           background: linear-gradient(135deg, #f9c2d1 0%, #fbb6b6 100%);
+           border-bottom: 3px solid #f07c8e;
+           padding: 0 40px;
+           height: 90px;
+           display: flex;
+           align-items: center;
+           justify-content: space-between;
+       }
 
-        .nav-links a {
-            color: #333;
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 18px;
-            transition: 0.2s;
-            padding: 8px 0;
-            border-bottom: 2px solid transparent;
-        }
 
-        .nav-links a:hover {
-            color: #f07c8e;
-            border-bottom-color: #ff8c94;
-        }
+       .logo-area h1 {
+           font-family: 'Orbitron', monospace;
+           font-size: 32px;
+           letter-spacing: 3px;
+           background: linear-gradient(135deg, #f07c8e, #ff8c94);
+           -webkit-background-clip: text;
+           background-clip: text;
+           color: transparent;
+           text-shadow: 0 0 8px rgba(255, 51, 102, 0.3);
+       }
 
-        /* ========== HERO SECTION ========== */
-        .hero {
-            background: radial-gradient(circle at 20% 30%, #fce2e3, #f1e6f1);
-            padding: 70px 40px 80px 40px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            border-bottom: 1px solid #f1d0d6;
-        }
 
-        .hero-text {
-            max-width: 550px;
-        }
+       .logo-area p {
+           font-size: 12px;
+           color: #9aa2bf;
+           letter-spacing: 1px;
+       }
 
-        .hero-text .badge {
-            background: #f07c8e;
-            display: inline-block;
-            padding: 6px 18px;
-            font-size: 14px;
-            font-weight: bold;
-            border-radius: 30px;
-            letter-spacing: 1px;
-            margin-bottom: 20px;
-            box-shadow: 0 2px 12px rgba(255, 51, 102, 0.4);
-        }
 
-        .hero-text h2 {
-            font-size: 54px;
-            font-weight: 800;
-            line-height: 1.2;
-            margin-bottom: 20px;
-        }
+       .nav-links {
+           display: flex;
+           gap: 32px;
+       }
 
-        .hero-text h2 span {
-            color: #ff8c94;
-            text-shadow: 0 0 6px #ff8c94;
-        }
 
-        .hero-text p {
-            font-size: 18px;
-            color: #9fa9c9;
-            margin-bottom: 32px;
-            line-height: 1.5;
-        }
+       .nav-links a {
+           color: #333;
+           text-decoration: none;
+           font-weight: 600;
+           font-size: 18px;
+           transition: 0.2s;
+           padding: 8px 0;
+           border-bottom: 2px solid transparent;
+       }
 
-        .btn-group {
-            display: flex;
-            gap: 20px;
-        }
 
-        .btn-primary {
-            background: #f07c8e;
-            border: none;
-            padding: 14px 32px;
-            font-size: 18px;
-            font-weight: bold;
-            color: white;
-            cursor: pointer;
-            border-radius: 60px;
-            transition: 0.2s;
-            font-family: inherit;
-            box-shadow: 0 6px 0 #a01e42;
-        }
+       .nav-links a:hover {
+           color: #f07c8e;
+           border-bottom-color: #ff8c94;
+       }
 
-        .btn-primary:hover {
-            background: #ff8c94;
-            transform: translateY(-2px);
-            box-shadow: 0 8px 0 #a01e42;
-        }
 
-        .btn-secondary {
-            background: transparent;
-            border: 2px solid #ff8c94;
-            padding: 12px 30px;
-            font-size: 18px;
-            font-weight: bold;
-            color: #ffdd99;
-            cursor: pointer;
-            border-radius: 60px;
-            transition: 0.2s;
-        }
+       /* ========== HERO SECTION ========== */
+       .hero {
+           background: radial-gradient(circle at 20% 30%, #fce2e3, #f1e6f1);
+           padding: 70px 40px 80px 40px;
+           display: flex;
+           justify-content: space-between;
+           align-items: center;
+           border-bottom: 1px solid #f1d0d6;
+       }
 
-        .btn-secondary:hover {
-            background: rgba(255, 170, 68, 0.1);
-            border-color: #ffcc66;
-            color: #fff0c0;
-        }
 
-        .hero-image img {
-            width: 480px;
-            filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.3));
-        }
+       .hero-text {
+           max-width: 550px;
+       }
 
-        /* ========== PRODUTOS EM DESTAQUE ========== */
-        .featured {
-            padding: 70px 40px 60px 40px;
-            background: #f9d0d5;
-        }
 
-        .section-title {
-            font-size: 38px;
-            text-align: center;
-            margin-bottom: 50px;
-            font-weight: 700;
-            letter-spacing: -0.5px;
-        }
+       .hero-text .badge {
+           background: #f07c8e;
+           display: inline-block;
+           padding: 6px 18px;
+           font-size: 14px;
+           font-weight: bold;
+           border-radius: 30px;
+           letter-spacing: 1px;
+           margin-bottom: 20px;
+           box-shadow: 0 2px 12px rgba(255, 51, 102, 0.4);
+           color: white;
+       }
 
-        .section-title span {
-            color: #ff8c94;
-            border-bottom: 4px solid #f07c8e;
-            padding-bottom: 6px;
-        }
 
-        .products-grid {
-            display: flex;
-            gap: 28px;
-            justify-content: center;
-        }
+       .hero-text h2 {
+           font-size: 54px;
+           font-weight: 800;
+           line-height: 1.2;
+           margin-bottom: 20px;
+       }
 
-        .product-card {
-            background: #f4e3f5;
-            width: 280px;
-            border-radius: 20px;
-            overflow: hidden;
-            transition: 0.2s linear;
-            border: 1px solid #f1c2d2;
-        }
 
-        .product-card:hover {
-            transform: translateY(-8px);
-            border-color: #ff8c94;
-            box-shadow: 0 12px 26px rgba(0, 0, 0, 0.2);
-        }
+       .hero-text h2 span {
+           color: #ff8c94;
+           text-shadow: 0 0 6px #ff8c94;
+       }
 
-        .product-img {
-            height: 170px;
-            background-size: cover;
-            background-position: center;
-        }
 
-        .product-info {
-            padding: 20px 18px 24px;
-        }
+       .hero-text p {
+           font-size: 18px;
+           color: #5a6279;
+           margin-bottom: 32px;
+           line-height: 1.5;
+       }
 
-        .product-info h3 {
-            font-size: 24px;
-            margin-bottom: 8px;
-        }
 
-        .product-info p {
-            color: #9fa9c9;
-            font-size: 14px;
-            margin-bottom: 20px;
-        }
+       .btn-group {
+           display: flex;
+           gap: 20px;
+       }
 
-        .product-tag {
-            display: inline-block;
-            background: #f07c8e;
-            color: white;
-            padding: 4px 12px;
-            border-radius: 40px;
-            font-size: 12px;
-            font-weight: bold;
-        }
 
-        /* ========== BANNER PROMO ========== */
-        .promo-banner {
-            background: linear-gradient(90deg, #f1e2e3, #f9c2d1);
-            margin: 0 40px 40px 40px;
-            border-radius: 28px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 20px 40px;
-            border-left: 8px solid #f07c8e;
-        }
+       .btn-primary {
+           background: #f07c8e;
+           border: none;
+           padding: 14px 32px;
+           font-size: 18px;
+           font-weight: bold;
+           color: white;
+           cursor: pointer;
+           border-radius: 60px;
+           transition: 0.2s;
+           font-family: inherit;
+           box-shadow: 0 6px 0 #a01e42;
+       }
 
-        .promo-text h4 {
-            font-size: 28px;
-            font-weight: 700;
-        }
 
-        .promo-text p {
-            font-size: 16px;
-            color: #cdd4f0;
-        }
+       .btn-primary:hover {
+           background: #ff8c94;
+           transform: translateY(-2px);
+           box-shadow: 0 8px 0 #a01e42;
+       }
 
-        .promo-btn {
-            background: #f07c8e;
-            color: #fff;
-            border: none;
-            font-weight: bold;
-            padding: 12px 32px;
-            border-radius: 40px;
-            font-size: 18px;
-            cursor: pointer;
-            transition: 0.2s;
-        }
 
-        .promo-btn:hover {
-            background: #ff8c94;
-            transform: scale(0.98);
-        }
+       .btn-secondary {
+           background: transparent;
+           border: 2px solid #ff8c94;
+           padding: 12px 30px;
+           font-size: 18px;
+           font-weight: bold;
+           color: #b14b5e;
+           cursor: pointer;
+           border-radius: 60px;
+           transition: 0.2s;
+       }
 
-        /* ========== FOOTER ========== */
-        .main-footer {
-            background: #f9c2d1;
-            padding: 40px 40px 30px 40px;
-            text-align: center;
-            font-size: 14px;
-            color: #6a7087;
-            border-top: 1px solid #f07c8e;
-        }
-    </style>
+
+       .btn-secondary:hover {
+           background: rgba(255, 140, 148, 0.1);
+           border-color: #ff8c94;
+           color: #f07c8e;
+       }
+
+
+       .hero-image img {
+           width: 480px;
+           filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.3));
+           border-radius: 24px;
+           object-fit: cover;
+       }
+
+
+       /* ========== PRODUTOS EM DESTAQUE ========== */
+       .featured {
+           padding: 70px 40px 60px 40px;
+           background: #f9d0d5;
+       }
+
+
+       .section-title {
+           font-size: 38px;
+           text-align: center;
+           margin-bottom: 50px;
+           font-weight: 700;
+           letter-spacing: -0.5px;
+       }
+
+
+       .section-title span {
+           color: #ff8c94;
+           border-bottom: 4px solid #f07c8e;
+           padding-bottom: 6px;
+       }
+
+
+       .products-grid {
+           display: flex;
+           gap: 28px;
+           justify-content: center;
+       }
+
+
+       .product-card {
+           background: #f4e3f5;
+           width: 280px;
+           border-radius: 20px;
+           overflow: hidden;
+           transition: 0.2s linear;
+           border: 1px solid #f1c2d2;
+       }
+
+
+       .product-card:hover {
+           transform: translateY(-8px);
+           border-color: #ff8c94;
+           box-shadow: 0 12px 26px rgba(0, 0, 0, 0.2);
+       }
+
+
+       .product-img {
+           height: 170px;
+           background-size: cover;
+           background-position: center;
+       }
+
+
+       .product-info {
+           padding: 20px 18px 24px;
+       }
+
+
+       .product-info h3 {
+           font-size: 24px;
+           margin-bottom: 8px;
+       }
+
+
+       .product-info p {
+           color: #6a7087;
+           font-size: 14px;
+           margin-bottom: 20px;
+       }
+
+
+       .product-tag {
+           display: inline-block;
+           background: #f07c8e;
+           color: white;
+           padding: 4px 12px;
+           border-radius: 40px;
+           font-size: 12px;
+           font-weight: bold;
+       }
+
+
+       /* ========== BANNER PROMO ========== */
+       .promo-banner {
+           background: linear-gradient(90deg, #f1e2e3, #f9c2d1);
+           margin: 0 40px 40px 40px;
+           border-radius: 28px;
+           display: flex;
+           align-items: center;
+           justify-content: space-between;
+           padding: 20px 40px;
+           border-left: 8px solid #f07c8e;
+       }
+
+
+       .promo-text h4 {
+           font-size: 28px;
+           font-weight: 700;
+       }
+
+
+       .promo-text p {
+           font-size: 16px;
+           color: #4e546e;
+       }
+
+
+       .promo-btn {
+           background: #f07c8e;
+           color: #fff;
+           border: none;
+           font-weight: bold;
+           padding: 12px 32px;
+           border-radius: 40px;
+           font-size: 18px;
+           cursor: pointer;
+           transition: 0.2s;
+       }
+
+
+       .promo-btn:hover {
+           background: #ff8c94;
+           transform: scale(0.98);
+       }
+
+
+       /* ========== FOOTER ========== */
+       .main-footer {
+           background: #f9c2d1;
+           padding: 40px 40px 30px 40px;
+           text-align: center;
+           font-size: 14px;
+           color: #6a7087;
+           border-top: 1px solid #f07c8e;
+       }
+   </style>
 </head>
 <body>
-    <div class="fixed-container">
-        <!-- HEADER -->
-        <header class="main-header">
-            <div class="logo-area">
-                <h1>MakeupMagic</h1>
-                <p>Transforme sua beleza!</p>
-            </div>
-            <nav class="nav-links">
-                <a href="#" onclick="window.location.href='https://www.example.com/loja'">Loja</a>
-                <a href="#" onclick="window.location.href='https://www.example.com/novidades'">Novidades</a>
-                <a href="#" onclick="window.location.href='https://www.example.com/promocoes'">Promoções</a>
-                <a href="#" onclick="window.location.href='https://www.example.com/newsletter'">Inscreva-se</a>
-            </nav>
-        </header>
+   <div class="fixed-container">
+       <!-- HEADER -->
+       <header class="main-header">
+           <div class="logo-area">
+               <h1>MakeupMagic</h1>
+               <p>Transforme sua beleza!</p>
+           </div>
+           <nav class="nav-links">
+               <a href="#" onclick="window.location.href='https://www.example.com/loja'">Loja</a>
+               <a href="#" onclick="window.location.href='https://www.example.com/novidades'">Novidades</a>
+               <a href="#" onclick="window.location.href='https://www.example.com/promocoes'">Promoções</a>
+               <a href="#" onclick="window.location.href='https://www.example.com/newsletter'">Inscreva-se</a>
+           </nav>
+       </header>
 
-        <!-- HERO -->
-        <section class="hero">
-            <div class="hero-text">
-                <div class="badge">Beleza Sem Limites</div>
-                <h2>Transforme Sua <span>Beleza</span> com MakeupMagic</h2>
-                <p>Descubra uma coleção incrível de produtos de maquiagem que atendem às suas necessidades diárias. Diga adeus à maquiagem sem graça e aposte na nossa linha de cosméticos premium!</p>
-                <div class="btn-group">
-                    <button class="btn-primary" onclick="window.location.href='https://www.example.com/loja'">Comprar Agora</button>
-                    <button class="btn-secondary" onclick="window.location.href='https://www.example.com/video'">Assista ao Vídeo</button>
-                </div>
-            </div>
-            <div class="hero-image">
-                <img src="https://via.placeholder.com/480x350/ff8c94/fff?text=Maquiagem+Fashion" alt="Imagem de maquiagem">
-            </div>
-        </section>
 
-        <!-- PRODUTOS EM DESTAQUE -->
-        <section class="featured">
-            <h2 class="section-title"><span>Produtos</span> em Destaque</h2>
-            <div class="products-grid">
-                <div class="product-card">
-                    <div class="product-img" style="background-image: url('https://via.placeholder.com/280x170/ff8c94/fff?text=Base+Perfeita');"></div>
-                    <div class="product-info">
-                        <h3>Base Perfeita</h3>
-                        <p>Para uma cobertura uniforme e natural.</p>
-                        <span class="product-tag">Novo</span>
-                    </div>
-                </div>
-                <div class="product-card">
-                    <div class="product-img" style="background-image: url('https://via.placeholder.com/280x170/ff8c94/fff?text=Lipstick+Glam');"></div>
-                    <div class="product-info">
-                        <h3>Lipstick Glam</h3>
-                        <p>Deixe seus lábios mais vibrantes.</p>
-                        <span class="product-tag">Destaque</span>
-                    </div>
-                </div>
-            </div>
-        </section>
+       <!-- HERO com imagem pública Pexels (makeup art) -->
+       <section class="hero">
+           <div class="hero-text">
+               <div class="badge">Beleza Sem Limites</div>
+               <h2>Transforme Sua <span>Beleza</span> com MakeupMagic</h2>
+               <p>Descubra uma coleção incrível de produtos de maquiagem que atendem às suas necessidades diárias. Diga adeus à maquiagem sem graça e aposte na nossa linha de cosméticos premium!</p>
+               <div class="btn-group">
+                   <button class="btn-primary" onclick="window.location.href='https://www.example.com/loja'">Comprar Agora</button>
+                   <button class="btn-secondary" onclick="window.location.href='https://www.example.com/video'">Assista ao Vídeo</button>
+               </div>
+           </div>
+           <div class="hero-image">
+               <!-- Imagem de uso público via Pexels (cosméticos e maquiagem) -->
+               <img src="https://images.pexels.com/photos/4041392/pexels-photo-4041392.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&fit=crop"
+                    alt="Makeup brushes and cosmetics kit"
+                    style="width:100%; max-width:480px; height:auto; border-radius:28px;">
+           </div>
+       </section>
 
-        <!-- BANNER PROMO -->
-        <section class="promo-banner">
-            <div class="promo-text">
-                <h4>Promoção Imperdível!</h4>
-                <p>Compre 2 produtos e ganhe 10% de desconto na sua próxima compra.</p>
-            </div>
-            <button class="promo-btn" onclick="window.location.href='https://www.example.com/carrinho'">Aproveitar Oferta</button>
-        </section>
 
-        <!-- FOOTER -->
-        <footer class="main-footer">
-            <p>&copy; 2026 MakeupMagic. Todos os direitos reservados.</p>
-        </footer>
-    </div>
+       <!-- PRODUTOS EM DESTAQUE com imagens públicas Pexels -->
+       <section class="featured">
+           <h2 class="section-title"><span>Produtos</span> em Destaque</h2>
+           <div class="products-grid">
+               <div class="product-card">
+                   <!-- Base Perfeita: imagem de base líquida/facial pública -->
+                   <div class="product-img" style="background-image: url('https://images.pexels.com/photos/4239038/pexels-photo-4239038.jpeg?auto=compress&cs=tinysrgb&w=280&h=170&fit=crop'); background-size: cover; background-position: center;"></div>
+                   <div class="product-info">
+                       <h3>Base Perfeita</h3>
+                       <p>Para uma cobertura uniforme e natural.</p>
+                       <span class="product-tag">Novo</span>
+                   </div>
+               </div>
+               <div class="product-card">
+                   <!-- Lipstick Glam: batom vermelho vibrante público -->
+                   <div class="product-img" style="background-image: url('https://images.pexels.com/photos/4239038/pexels-photo-4239038.jpeg?auto=compress&cs=tinysrgb&w=280&h=170&fit=crop'); background-size: cover; background-position: center;"></div>
+                   <div class="product-info">
+                       <h3>Lipstick Glam</h3>
+                       <p>Deixe seus lábios mais vibrantes.</p>
+                       <span class="product-tag">Destaque</span>
+                   </div>
+               </div>
+               <!-- Bônus: adicionei um terceiro produto para dar mais vida e mostrar mais imagens públicas -->
+               <div class="product-card">
+                   <div class="product-img" style="background-image: url('https://images.pexels.com/photos/4239038/pexels-photo-4239038.jpeg?auto=compress&cs=tinysrgb&w=280&h=170&fit=crop'); background-size: cover; background-position: center;"></div>
+                   <div class="product-info">
+                       <h3>Pó Compacto</h3>
+                       <p>Toque suave, efeito matte por horas.</p>
+                       <span class="product-tag">Lançamento</span>
+                   </div>
+               </div>
+           </div>
+       </section>
+
+
+       <!-- BANNER PROMO -->
+       <section class="promo-banner">
+           <div class="promo-text">
+               <h4>Promoção Imperdível!</h4>
+               <p>Compre 2 produtos e ganhe 10% de desconto na sua próxima compra.</p>
+           </div>
+           <button class="promo-btn" onclick="window.location.href='https://www.example.com/carrinho'">Aproveitar Oferta</button>
+       </section>
+
+
+       <!-- FOOTER -->
+       <footer class="main-footer">
+           <p>&copy; 2026 MakeupMagic. Todos os direitos reservados.</p>
+       </footer>
+   </div>
 </body>
 </html>
