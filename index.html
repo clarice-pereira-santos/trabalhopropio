@@ -284,4 +284,95 @@
         /* ========== FOOTER ========== */
         .main-footer {
             background: #f9c2d1;
-            padding: 40px 40px 30
+            padding: 40px 40px 30px 40px;
+            text-align: center;
+            font-size: 14px;
+            color: #6a7087;
+            border-top: 1px solid #f07c8e;
+        }
+
+        .main-footer p {
+            font-size: 14px;
+            color: #9fa9c9;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="fixed-container">
+        <!-- HEADER -->
+        <header class="main-header">
+            <div class="logo-area">
+                <h1>MakeupMagic</h1>
+                <p>Transforme sua beleza!</p>
+            </div>
+            <nav class="nav-links">
+                <a href="#" onclick="alert('Redirecionando para a Loja...')">Loja</a>
+                <a href="#" onclick="alert('Confira nossos novos lançamentos!')">Novidades</a>
+                <a href="#" onclick="alert('Descubra as promoções da semana!')">Promoções</a>
+                <a href="#" onclick="alert('Junte-se à nossa newsletter!')">Inscreva-se</a>
+            </nav>
+        </header>
+
+        <!-- HERO -->
+        <section class="hero">
+            <div class="hero-text">
+                <div class="badge">Beleza Sem Limites</div>
+                <h2>Transforme Sua <span>Beleza</span> com MakeupMagic</h2>
+                <p>Descubra uma coleção incrível de produtos de maquiagem que atendem às suas necessidades diárias. Diga adeus à maquiagem sem graça e aposte na nossa linha de cosméticos premium!</p>
+                <div class="btn-group">
+                    <button class="btn-primary" onclick="alert('Indo para a Loja!')">Comprar Agora</button>
+                    <button class="btn-secondary" onclick="alert('Assista ao nosso vídeo!')">Assista ao Vídeo</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://via.placeholder.com/480x350?text=Maquiagem+Fashion" alt="Imagem de maquiagem">
+            </div>
+        </section>
+
+        <!-- PRODUTOS EM DESTAQUE -->
+        <section class="featured">
+            <h2 class="section-title"><span>Produtos</span> em Destaque</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://via.placeholder.com/280x170/ff8c94/fff?text=Base+Perfeita');"></div>
+                    <div class="product-info">
+                        <h3>Base Perfeita</h3>
+                        <p>Para uma cobertura uniforme e natural.</p>
+                        <span class="product-tag">Novo</span>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://via.placeholder.com/280x170/ff8c94/fff?text=Lipstick+Glam');"></div>
+                    <div class="product-info">
+                        <h3>Lipstick Glam</h3>
+                        <p>Deixe seus lábios mais vibrantes.</p>
+                        <span class="product-tag">Destaque</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BANNER PROMO -->
+        <section class="promo-banner">
+            <div class="promo-text">
+                <h4>Promoção Imperdível!</h4>
+                <p>Compre 2 produtos e ganhe 10% de desconto na sua próxima compra.</p>
+            </div>
+            <button class="promo-btn" onclick="alert('Oferta no carrinho!')">Aproveitar Oferta</button>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="main-footer">
+            <p>&copy; 2026 MakeupMagic. Todos os direitos reservados.</p>
+        </footer>
+    </div>
+
+    <script>
+        // Botões de interação com o usuário
+        function alertar(msg) {
+            alert(msg);
+        }
+    </script>
+</body>
+</html>
